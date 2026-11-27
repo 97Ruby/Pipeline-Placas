@@ -1,0 +1,21 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Executar Tesseract",
+			"type": "shell",
+			"command": "C:\\Users\\joice.celestino\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+			"args": ["ocr_tesseract.py"],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Executar EasyOCR",
+			"type": "shell",
+			"command": "C:\\Users\\joice.celestino\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+			"args": ["ocr_easyocr.py"],
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}
